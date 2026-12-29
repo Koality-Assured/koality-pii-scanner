@@ -6,6 +6,13 @@ This file is an append-only, high-level log of material repository changes. It i
 
 ## Entries (Newest First)
 
+### 2026-12-29 — Fix invalid `github/codeql-action` commit SHA in CI
+
+**Owner:** Koality Assured
+**Summary:**
+- Replaced unreachable commit SHA `cf12ceefebab2c867b9c35d7f907e059681d37ab` (HTTP 422 on `github/codeql-action`) with verified `v3.39.7` commit SHA `107d1bed955603d0450c957e04541fd3660ec063` for `github/codeql-action/init` and `github/codeql-action/analyze` in `.github/workflows/ci.yml`.
+- Resolves recurring Dependabot `unknown_error` failures on `github/codeql-action/*`.
+
 ### 2026-10-10 — Koality Assured generalization, SARIF output, suppression, and scanner improvements
 
 **Owner:** Koality Assured
